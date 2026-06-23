@@ -1,0 +1,16 @@
+18:05:21 | INFO     | __main__ | Starting Object Vision Pro...
+18:05:43 | INFO     | core.video_stream | Camera 0 opened at 1280x720
+18:05:43 | INFO     | core.detector | Loading model 'yolov8n.pt' on device 'cpu'
+18:05:44 | INFO     | core.detector | Model 'yolov8n.pt' loaded successfully.
+18:13:29 | INFO     | core.detector | Loading model 'yolov8m.pt' on device 'cpu'
+18:13:30 | INFO     | core.detector | Model 'yolov8m.pt' loaded successfully.
+18:13:36 | INFO     | core.detector | Loading model 'yolov8n.pt' on device 'cpu'
+18:13:36 | INFO     | core.detector | Model 'yolov8n.pt' loaded successfully.
+18:13:38 | INFO     | core.video_stream | Camera 0 released.
+18:13:42 | INFO     | config.settings | Settings saved to C:\Users\Joao Pedro\Desktop\object_vision_pro\config\user_config.json
+20:44:12 | INFO     | __main__ | Starting Object Vision Pro...
+20:44:23 | INFO     | core.video_stream | Camera 0 opened at 1280x720
+20:44:23 | INFO     | core.detector | Loading model 'yolov8n.pt' on device 'cpu'
+20:44:24 | INFO     | core.detector | Model 'yolov8n.pt' loaded successfully.
+20:45:14 | INFO     | core.video_stream | Camera 0 released.
+20:45:15 | INFO     | config.settings | Settings saved to C:\Users\Joao Pedro\Desktop\object_vision_pro\config\user_config.json

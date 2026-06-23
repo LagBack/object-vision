@@ -1,0 +1,21 @@
+{
+  "camera_index": 0,
+  "capture_width": 1280,
+  "capture_height": 720,
+  "target_capture_fps": 30,
+  "model_key": "YOLOv8n (Fastest)",
+  "confidence_threshold": 0.45,
+  "iou_threshold": 0.05,
+  "device": "auto",
+  "half_precision": true,
+  "frame_skip": 0,
+  "tracking_enabled": true,
+  "tracker_key": "ByteTrack",
+  "roi_enabled": false,
+  "ocr_enabled": false,
+  "ocr_every_n_frames": 10,
+  "show_labels": true,
+  "show_confidence": true,
+  "show_track_ids": true,
+  "max_log_entries": 5000
+}
